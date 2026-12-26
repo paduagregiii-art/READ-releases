@@ -1,9 +1,12 @@
 {
-  "versionCode": 26,
-  "versionName": "4.9",
+  "versionCode": 27,
+  "versionName": "5.0",
   "notes": [
-    "New themes: Default, Rainy season, Graduation and Christmas, with moving decorations",
-    "Choose the theme for each month in the admin page"
+    "Safer sign-in: the default password must be changed",
+    "Deleting now needs an admin username and password",
+    "Student suggestions show only name and grade, after 3 letters",
+    "Each school has its own Google Drive key",
+    "Unlock and close app: unpins and closes READ"
   ],
   "apk": "https://raw.githubusercontent.com/paduagregiii-art/READ-releases/main/READ.apk"
 }
