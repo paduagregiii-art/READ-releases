@@ -1,12 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "5.0",
+  "versionCode": 28,
+  "versionName": "5.1",
   "notes": [
-    "Safer sign-in: the default password must be changed",
-    "Deleting now needs an admin username and password",
-    "Student suggestions show only name and grade, after 3 letters",
-    "Each school has its own Google Drive key",
-    "Unlock and close app: unpins and closes READ"
+    "Easier Google Drive setup: choose the school and type its 10-character code",
+    "Folder links and secret keys are no longer kept on the tablet"
   ],
   "apk": "https://raw.githubusercontent.com/paduagregiii-art/READ-releases/main/READ.apk"
 }
