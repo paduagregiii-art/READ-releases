@@ -1,0 +1,9 @@
+{
+  "versionCode": 26,
+  "versionName": "4.9",
+  "notes": [
+    "New themes: Default, Rainy season, Graduation and Christmas, with moving decorations",
+    "Choose the theme for each month in the admin page"
+  ],
+  "apk": "https://raw.githubusercontent.com/paduagregiii-art/READ-releases/main/READ.apk"
+}
