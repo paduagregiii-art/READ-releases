@@ -1,8 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "5.2",
+  "versionCode": 30,
+  "versionName": "5.3",
   "notes": [
-    "Fixed: the admin dashboard was blank (totals, charts and entries now show)"
+    "Fixed: CSV files with separate Last Name and First Name columns",
+    "Fixed: letters such as \u00f1 in CSV files",
+    "Fixed: semicolon and tab separated CSV files"
   ],
   "apk": "https://raw.githubusercontent.com/paduagregiii-art/READ-releases/main/READ.apk"
 }
