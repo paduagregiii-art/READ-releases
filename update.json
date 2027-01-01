@@ -1,9 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "5.1",
+  "versionCode": 29,
+  "versionName": "5.2",
   "notes": [
-    "Easier Google Drive setup: choose the school and type its 10-character code",
-    "Folder links and secret keys are no longer kept on the tablet"
+    "Fixed: the admin dashboard was blank (totals, charts and entries now show)"
   ],
   "apk": "https://raw.githubusercontent.com/paduagregiii-art/READ-releases/main/READ.apk"
 }
